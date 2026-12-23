@@ -6,8 +6,8 @@ const PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><pat
 // 카테고리 정의: [이름, 비공개 여부, 입력 칸들]. 입력 칸: [저장 이름, 표시 이름, 종류]
 const KIND={
 scenarios:{n:'시나리오',f:[['summary','한 줄 소개'],['body','내용 ("장면"으로 시작하는 줄은 소제목이 돼요)','long']]},
-characters:{n:'캐릭터',name:'이름 (예: 서무관_v01)',group:1,pics:1,f:[['role','역할'],['nature','성격'],['look','생김새'],['prompt','사용한 프롬프트','area']]},
-backgrounds:{n:'배경',name:'이름',pics:1,f:[['when','시간과 장소'],['look','구성'],['prompt','사용한 프롬프트','area']]},
+characters:{n:'캐릭터',name:'이름 (예: 서무관_v01)',group:1,pics:1,f:[['role','역할'],['nature','성격'],['look','생김새'],['prompt','사용한 프롬프트 (방문자에게는 앞 3분의 1만 보여요)','area']]},
+backgrounds:{n:'배경',name:'이름',pics:1,f:[['when','시간과 장소'],['look','구성'],['prompt','사용한 프롬프트 (방문자에게는 앞 3분의 1만 보여요)','area']]},
 films:{n:'완성본',f:[['url','유튜브 링크','url'],['length','영상 길이 (예: 3:42)'],['summary','작품 설명','area'],['note','제작 기록 (방문자에게도 보여요)','area']]},
 bgm:{n:'BGM',lock:1,file:['MP3 파일','audio/mpeg,.mp3'],f:[['mood','분위기'],['source','출처와 라이선스']]},
 skills:{n:'스킬',lock:1,file:['스킬 파일',''],f:[['summary','언제 쓰는 스킬인지'],['body','사용법','area'],['prompt','예시 프롬프트','area']]}};
@@ -40,7 +40,7 @@ const card=x=>`<a href="#item-${x.id}"><div class="pic">${img(x)}${x.info.length
 const row=x=>`<a class="row" href="#item-${x.id}"><div><h2>${esc(x.title)}</h2><p class="sub">${esc(x.info.summary)}</p></div><span class="sub">${x.draft?'임시저장, 나만 보임':day(x.made_on)}</span></a>`;
 const own=x=>me?`<div class="own">${x.kind==='bgm'?`<button class="btn" data-song="${x.id}">내려받기</button>`:''}<button class="btn" data-edit="${x.id}">수정</button><button class="btn" data-del="${x.id}">삭제</button></div>`:'';
 const track=x=>`<div class="track"><button class="rnd" data-play="${x.id}" aria-pressed="false" aria-label="${esc(x.title)} 듣기">${PLAY}</button><div><h3>${esc(x.title)}</h3><p class="sub">${esc([x.info.mood,x.info.source&&'출처: '+x.info.source].filter(Boolean).join(', '))}</p><input class="seek" type="range" min="0" max="1000" value="0" aria-label="${esc(x.title)} 재생 위치" disabled></div><span class="sub">${esc(x.info.length)}</span>${own(x)}</div>`;
-const prompt=x=>x.info.prompt?`<h2 class="small">${x.kind==='skills'?'예시 프롬프트':'사용한 프롬프트'}</h2><pre>${esc(x.info.prompt)}</pre><button class="btn" data-copy="${x.id}">프롬프트 복사</button>`:'';
+const prompt=x=>x.info.prompt?`<h2 class="small">${x.kind==='skills'?'예시 프롬프트':'사용한 프롬프트'}</h2><pre>${esc(x.info.prompt)}${x.info.more&&!me?'...':''}</pre>${!x.info.more?'':me?'<p class="sub" style="margin-bottom:12px">방문자에게는 앞 3분의 1만 보여요.</p>':'<p class="sub">프롬프트는 일부만 공개해요.</p>'}${x.info.more&&!me?'':`<button class="btn" data-copy="${x.id}">프롬프트 복사</button>`}`:'';
 const skill=x=>{const v=x.info.versions||[];return `<details class="skill" id="s-${x.id}"><summary><h2>${esc(x.title)}</h2> <span class="sub">${v[0]?'버전 '+v[0].v:''}</span><p class="sub">${esc(x.info.summary)}</p></summary>${x.info.body?`<h3>사용법</h3><p class="text">${esc(x.info.body)}</p>`:''}${prompt(x)}${v.length?`<h2 class="small">버전 기록</h2>${v.map((y,i)=>`<div class="ver"><div>버전 ${y.v}, ${day(y.at)}<p class="sub">${esc(y.note)}</p></div><button class="btn" data-down="${x.id}" data-i="${i}">내려받기</button></div>`).join('')}`:''}${own(x)}</details>`};
 const DRAW={scenarios:row,characters:card,backgrounds:card,films:card,bgm:track,skills:skill},BOX={characters:'cast',backgrounds:'films duo',films:'films'};
 const box=(k,l)=>`<div class="${BOX[k]||''}" data-list>${l.map(DRAW[k]).join('')}</div>`;
@@ -121,22 +121,30 @@ const send=async(k,blob,ext)=>{const n=KIND[k]&&!KIND[k].lock?SITE:VAULT;await p
 const used=n=>{const s=store[n];return s?Math.max((s.m.size||0)*1024,[...s.files.values()].reduce((a,f)=>a+(f.size||0),0)):0};
 // 같은 자료가 양쪽에 있으면(옮기다 끊긴 경우) 공개된 쪽을 보여준다
 const sync=()=>{const a=store[SITE].data,b=store[VAULT]?.data||blank(),seen=new Set(a.items.map(x=>x.id));
-items=[...a.items,...b.items.filter(x=>!seen.has(x.id))].sort((x,y)=>y.made_on.localeCompare(x.made_on)||y.created_at.localeCompare(x.created_at));
+const f=fulls();items=[...a.items.map(x=>x.info.more&&f[x.id]!==undefined?{...x,info:{...x.info,prompt:f[x.id]}}:x),...b.items.filter(x=>!seen.has(x.id))].sort((x,y)=>y.made_on.localeCompare(x.made_on)||y.created_at.localeCompare(x.created_at));
 links=[...new Map([...a.links,...b.links].map(l=>[l.film_id+l.item_id,l])).values()]};
 const has=(n,id)=>store[n].data.items.some(x=>x.id===id);
 // 자료 하나를 제자리에 저장하고, 반대쪽에 남은 것을 정리한다. want: 작품에 연결할 자료들
 const keep=async(rec,{want,puts,drops}={})=>{const to=hid(rec)?VAULT:SITE,from=to===SITE?VAULT:SITE,mk=y=>({film_id:rec.id,item_id:y});
 const move=want?[]:store[from].data.links.filter(l=>l.item_id===rec.id),here=want?.filter(y=>!hid(get(y))),there=want?.filter(y=>hid(get(y)));
-await commit(to,{puts,drops,edit:d=>{const i=d.items.findIndex(x=>x.id===rec.id);i<0?d.items.push(rec):d.items[i]=rec;
+await commit(to,{puts,drops,edit:d=>{const i=d.items.findIndex(x=>x.id===rec.id),y=to===SITE?open_(rec):rec;i<0?d.items.push(y):d.items[i]=y;
 if(want)d.links=[...d.links.filter(l=>l.film_id!==rec.id),...here.map(mk)];else d.links.push(...move.filter(l=>!d.links.some(o=>o.film_id===l.film_id&&o.item_id===l.item_id)));return d}});
 editing=rec;const had=store[from].data.links.filter(l=>l.film_id===rec.id).map(l=>l.item_id).sort().join();
 if(has(from,rec.id)||move.length||want&&had!==[...there].sort().join())try{await commit(from,{edit:d=>{d.items=d.items.filter(x=>x.id!==rec.id);d.links=want?[...d.links.filter(l=>l.film_id!==rec.id),...there.map(mk)]:d.links.filter(l=>l.item_id!==rec.id);return d}})}
 catch(e){sync();throw Error((to===VAULT?'임시저장은 했지만 공개된 글을 내리지 못해서 아직 공개 상태예요. ':'자료는 저장했지만 마무리하지 못했어요. ')+'한 번 더 저장해 주세요. '+why(e))}};
 const drop=async x=>{const n=has(SITE,x.id)?SITE:VAULT,o=n===SITE?VAULT:SITE,near=l=>l.film_id===x.id||l.item_id===x.id,edit=d=>({...d,items:d.items.filter(y=>y.id!==x.id),links:d.links.filter(l=>!near(l))});
 const drops=[...new Set([x.file_path,x.thumb_path,...(x.info.versions||[]).map(v=>v.path),...pics(x).flatMap(p=>[p.path,p.thumb])].filter(Boolean))];
-await commit(n,{edit,drops});if(has(o,x.id)||store[o].data.links.some(near))await commit(o,{edit});waste.push(...pics(x).map(p=>p.path));await vaultRaw([])};
+await commit(n,{edit,drops});if(has(o,x.id)||store[o].data.links.some(near))await commit(o,{edit});waste.push(...pics(x).map(p=>p.path));await vaultRaw([]);await hoard({[x.id]:undefined})};
 const grab=async(n,p,type)=>local[p]||(local[p]=URL.createObjectURL(new Blob([await api(`${at_(n)}/contents/${p}`,{raw:1})],{type})));
 const secret=(p,type)=>grab(VAULT,p,type);
+// 프롬프트: 공개 목록에는 앞 3분의 1만 두고(info.more), 전문은 비공개 목록의 prompts에 둔다
+const teaser=t=>{const a=[...(t||'')];if(a.length<3)return{prompt:t||'',more:false};let p=a.slice(0,Math.ceil(a.length/3)).join('');const w=p.search(/\s\S*$/);if(w>0&&p.length-w<=20)p=p.slice(0,w);return{prompt:p.replace(/[\s.…]+$/,''),more:true}};
+const open_=x=>KIND[x.kind].pics?{...x,info:{...x.info,...teaser(x.info.prompt)}}:x;
+const fulls=()=>store[VAULT]?.data.prompts||{};
+const hoard=async m=>{const n=Object.entries(m).filter(([i,t])=>fulls()[i]!==t);if(n.length)await commit(VAULT,{edit:d=>{d.prompts={...d.prompts};for(const[i,t]of n)t===undefined?delete d.prompts[i]:d.prompts[i]=t;return d}})};
+// 예전에 전문이 공개된 자료: 전문을 비공개로 옮긴 다음에만 공개 쪽을 줄인다
+const conceal=async()=>{const m=Object.fromEntries(store[SITE].data.items.filter(x=>KIND[x.kind].pics&&!x.info.more&&teaser(x.info.prompt).more).map(x=>[x.id,x.info.prompt]));if(!Object.keys(m).length)return;
+await hoard(m);await commit(SITE,{edit:d=>{d.items=d.items.map(x=>!x.info.more&&m[x.id]!==undefined&&m[x.id]===x.info.prompt?open_(x):x);return d}})};
 // 그림 원본: 비공개 목록의 originals에 {공개 그림 경로: {path, name}}로 적어, 공개 목록에는 흔적이 남지 않는다
 const raws=()=>store[VAULT]?.data.originals||{};
 let waste=[]; // 지운 그림의 공개 경로. 원본 정리가 끝날 때까지 기억한다
@@ -150,13 +158,13 @@ const forget=()=>{key='';me=false;store={};box_(()=>sessionStorage.removeItem(KE
 const enterOwner=async()=>{const u=await api('/user');if(u.login.toLowerCase()!==OWNER.toLowerCase())throw Error('이 열쇠는 사이트 주인의 것이 아니에요.');
 who={name:u.login,email:`${u.id}+${u.login}@users.noreply.github.com`}; // 공개 기록에 실제 이메일이 남지 않게 한다
 const got=await Promise.all([SITE,VAULT].map(async n=>{let m;try{m=await info_(n)}catch(e){throw e.status===404||e.status===403?Error(`이 열쇠로는 ${n===SITE?'사이트':'비공개'} 보관함을 볼 수 없어요. 열쇠를 만들 때 보관함 두 개를 모두 골랐는지 확인해 주세요.`):e}return[n,await look(n,m)]}));
-store=Object.fromEntries(got);me=true};
+store=Object.fromEntries(got);me=true;try{await conceal()}catch(e){console.error(e);setTimeout(()=>toast('예전 프롬프트를 아직 가리지 못했어요. '+why(e)),300)}};
 const refresh=async focus=>{try{let note='';
 if(key)try{await enterOwner()}catch(e){if(e.status!==401)throw e;forget();note=why(e).replace('로그아웃한 뒤 ','')}
 if(!me){const r=await fetch(LIST,{cache:'no-cache'});if(!r.ok&&r.status!==404)throw Error('network');store={[SITE]:{data:r.ok?await r.json():blank()}}}
 sync();ready=true;draw(focus);if(note)toast(note);return true
 }catch(e){console.error(e);$('app').innerHTML=`<div class="wrap page"><h1 tabindex="-1">자료를 불러오지 못했어요</h1><p style="margin:16px 0">${esc(why(e))}</p><div class="own"><button class="btn" id="retry">다시 불러오기</button>${key?'<button class="btn" id="leave">로그아웃</button>':''}</div></div>`;$('retry').onclick=()=>refresh();if(key)$('leave').onclick=()=>{forget();refresh(true)};return false}};
-$('login').onclick=async()=>{if(!me){$('lerr').textContent='';$('ldlg').showModal();return}forget();await refresh(true)};
+$('login').onclick=async()=>{if(!me){$('lerr').textContent='';$('ldlg').showModal();return}forget();$('fields').innerHTML='';await refresh(true)};
 $('ldlg').onclose=()=>{$('key').value=''};
 $('lclose').onclick=()=>$('ldlg').close();
 $('lform').onsubmit=async e=>{e.preventDefault();const b=$('lgo');if(b.disabled)return;b.disabled=true;b.textContent='확인하는 중';$('lerr').textContent='';key=$('key').value.trim();
@@ -233,6 +241,7 @@ if(f){room(f.size);say('파일 올리는 중');const q=await send(k,f,(/\.([a-z0
 if(k==='bgm')info.length=await seconds(f);
 if(k==='skills'){const v=info.versions||[];info.versions=[{v:(v[0]?.v||0)+1,note:$('f-change').value.trim(),at:today(),path:rec.file_path,name:f.name},...v]}
 else if(x)old=[x.file_path].filter(Boolean)}
+if(c.pics){info.more=teaser(info.prompt).more;await hoard({[rec.id]:info.more?info.prompt:undefined})}
 await keep(rec,{puts,drops:old,want:k==='films'?[...document.querySelectorAll('[name=link]:checked')].map(y=>y.value):undefined});
 if(c.pics){waste.push(...old);try{await vaultRaw(bag.filter(p=>p.raw))}catch(e){sync();throw Error('그림은 저장했지만 원본을 보관하지 못했어요. 한 번 더 저장해 주세요. '+why(e))}}
 dirty=false;empty_bag();$('dlg').close();
