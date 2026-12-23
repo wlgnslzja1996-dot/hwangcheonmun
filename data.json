@@ -1,29 +1,4 @@
 {
- "items": [
-  {
-   "id": "ac6cebb7-b411-43bb-a29f-03cc6e9a2c45",
-   "created_at": "2026-12-23T05:43:53.099Z",
-   "kind": "characters",
-   "title": "서무관_v01_캐릭터 시트",
-   "draft": false,
-   "info": {
-    "role": "주인공_찐따",
-    "nature": "소심",
-    "look": "음침",
-    "prompt": "Japanese TV anime character design sheet (settei) style, very thin delicate\nlineart, dark brown lines, flat muted colors, minimal shading.\n\nMOST IMPORTANT RULE, applies to all ten drawings: the character's eyes are never\ndrawn. The upper face is always covered by a solid mass of long black bangs, and\nbelow the bangs only the lower part of the glasses is visible, with fully opaque,\nflat blank white lenses and nothing drawn inside them. The bangs and glasses stay\nin this exact position in every view and every expression. No eyes, pupils, eyelids,\neyelashes, closed-eye lines or eyebrows anywhere.\n\nUse the attached image as the exact reference for the character and art style.\nKeep the same face, hairstyle, glasses, body proportions, outfit, colors and line\nthickness. Do not copy its pose, its portrait format, the Japanese text or the\nfaint star mark in the lower right corner.\n\nCreate a character model sheet of this same male character, 3:2 landscape layout.\nThe left two-thirds shows four full-body turnaround views in one row; the right\none-third shows six facial expressions in a grid of 2 columns and 3 rows.\nIdentical character design in every drawing, clear empty space between all drawings.\n\nCharacter: 17 years old, slightly short height (167 cm), same head-to-body ratio as the\nreference, very thin slender youthful build, narrow sloping shoulders, slim arms,\nporcelain-white fair skin, soft smooth cheeks, natural-sized hands and feet,\nbelievable anatomy with subtle stylization.\n\nHair and glasses: fluffy messy black hair with flicked-out ends, covering the\ntops of the ears and reaching the nape, long thick jagged bangs with no gaps,\nhanging down over the glasses, thin lower rims, opaque blank white lenses.\n\nOutfit: off-white short-sleeved school shirt with a pointed collar, worn untucked,\none thin navy stripe near each sleeve hem, one chest pocket on the same side as in\nthe reference with a navy stripe along its top, plain blank navy name tag above the\npocket, long solid charcoal-black necktie, muted slate-navy straight-leg trousers,\nplain black lace-up sneakers, no other accessories. Large plain areas of fabric.\n\nTurnaround, from left to right:\n1. Front view, body facing straight forward.\n2. Three-quarter front view.\n3. Side view in full profile, thick bangs and side hair covering the upper face down\nto the glasses, opaque white lens, only the nose, mouth and jaw visible.\n4. Back view, messy back hair covering the nape, plain shirt back with no pocket,\nname tag or necktie visible, face not visible.\nAll four at the same height, aligned on the same ground line, neutral standing pose\nwith both arms relaxed straight down at the sides, feet close together, shoulders\ndrawn slightly inward, timid neutral expression.\n\nExpressions, head and shoulders only, all the same size, heads slightly larger\nthan in the turnaround. Emotion is shown only through the mouth, nose, cheeks,\nsweat, tears and head angle, while the bangs and white lenses stay unchanged:\nRow 1 left, neutral: small closed mouth, slightly lowered chin.\nRow 1 right, big happy laugh: wide open smiling mouth, raised cheeks, light flat\nblush, head slightly tilted.\nRow 2 left, surprised: small round open mouth, shoulders slightly raised.\nRow 2 right, furious: wide shouting mouth with clenched teeth, wrinkled nose, jaw\nthrust forward, shoulders tensed.\nRow 3 left, shocked: jaw dropped in a very large open mouth, pale face, cold sweat\ndrops on the cheeks.\nRow 3 right, sad: trembling downturned lips, tears running down the cheeks from\nbeneath the lower rims of the glasses, head bowed low.\n\nColoring: one subtle shadow tone close to the base color, in large simple\nshapes, only a few long flowing fabric folds, no gradients, no highlights.\n\nPlain pure white background, all four turnaround figures fully visible from head\nto toe, empty space above the heads and below the feet. No text, letters, captions,\nlabels or panel borders anywhere.",
-    "group": "01_서무관",
-    "images": [
-     {
-      "path": "files/characters/bd3e03d0-803f-4e87-8185-197e6b4fad48.webp",
-      "thumb": "files/characters/ffad04c7-1e3f-44e4-a59f-4a008986ea76.webp",
-      "label": "캐릭터 시트"
-     }
-    ]
-   },
-   "made_on": "2026-12-23",
-   "file_path": "files/characters/bd3e03d0-803f-4e87-8185-197e6b4fad48.webp",
-   "thumb_path": "files/characters/ffad04c7-1e3f-44e4-a59f-4a008986ea76.webp"
-  }
- ],
+ "items": [],
  "links": []
 }
