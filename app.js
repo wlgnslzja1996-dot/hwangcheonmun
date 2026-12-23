@@ -38,7 +38,7 @@ const img=(x,big)=>{const v=x.kind==='films'&&tube(x.info.url),s=v?`https://i.yt
 return s?`<img src="${esc(s)}" alt="" loading="${big?'eager':'lazy'}"${big&&v?` data-small="https://i.ytimg.com/vi/${v}/hqdefault.jpg"`:''}>`:''};
 const card=x=>`<a href="#item-${x.id}"><div class="pic">${img(x)}${x.info.length?`<span class="len">${esc(x.info.length)}</span>`:''}</div><h3>${esc(x.title)}</h3><p class="sub">${esc(x.kind==='films'?day(x.made_on):x.info.role||x.info.when)}</p></a>`;
 const row=x=>`<a class="row" href="#item-${x.id}"><div><h2>${esc(x.title)}</h2><p class="sub">${esc(x.info.summary)}</p></div><span class="sub">${x.draft?'임시저장, 나만 보임':day(x.made_on)}</span></a>`;
-const own=x=>me?`<div class="own"><button class="btn" data-edit="${x.id}">수정</button><button class="btn" data-del="${x.id}">삭제</button></div>`:'';
+const own=x=>me?`<div class="own">${x.kind==='bgm'?`<button class="btn" data-song="${x.id}">내려받기</button>`:''}<button class="btn" data-edit="${x.id}">수정</button><button class="btn" data-del="${x.id}">삭제</button></div>`:'';
 const track=x=>`<div class="track"><button class="rnd" data-play="${x.id}" aria-pressed="false" aria-label="${esc(x.title)} 듣기">${PLAY}</button><div><h3>${esc(x.title)}</h3><p class="sub">${esc([x.info.mood,x.info.source&&'출처: '+x.info.source].filter(Boolean).join(', '))}</p><input class="seek" type="range" min="0" max="1000" value="0" aria-label="${esc(x.title)} 재생 위치" disabled></div><span class="sub">${esc(x.info.length)}</span>${own(x)}</div>`;
 const prompt=x=>x.info.prompt?`<h2 class="small">${x.kind==='skills'?'예시 프롬프트':'사용한 프롬프트'}</h2><pre>${esc(x.info.prompt)}</pre><button class="btn" data-copy="${x.id}">프롬프트 복사</button>`:'';
 const skill=x=>{const v=x.info.versions||[];return `<details class="skill" id="s-${x.id}"><summary><h2>${esc(x.title)}</h2> <span class="sub">${v[0]?'버전 '+v[0].v:''}</span><p class="sub">${esc(x.info.summary)}</p></summary>${x.info.body?`<h3>사용법</h3><p class="text">${esc(x.info.body)}</p>`:''}${prompt(x)}${v.length?`<h2 class="small">버전 기록</h2>${v.map((y,i)=>`<div class="ver"><div>버전 ${y.v}, ${day(y.at)}<p class="sub">${esc(y.note)}</p></div><button class="btn" data-down="${x.id}" data-i="${i}">내려받기</button></div>`).join('')}`:''}${own(x)}</details>`};
@@ -67,7 +67,7 @@ document.addEventListener('click',e=>{const a=e.target.closest?.('.ways a');if(!
 addEventListener('hashchange',()=>{if(going)requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(arrive,60)))});
 const home=gate;
 const gallery=x=>{const p=pics(x);if(!p.length)return '';const many=p.length>1;
-return `<div class="gal"><div class="reel" tabindex="${many?0:-1}" aria-label="${esc(x.title)} 그림 ${p.length}장">${p.map((y,i)=>`<figure><img src="${esc(pub(y.path))}" alt="${esc(y.label||x.title)}" loading="${i?'lazy':'eager'}">${y.label?`<figcaption>${esc(y.label)}</figcaption>`:''}</figure>`).join('')}</div>${many?`<div class="turn"><button class="btn" data-turn="-1" aria-label="이전 그림">이전</button><span class="sub"><b class="now">1</b> / ${p.length}</span><button class="btn" data-turn="1" aria-label="다음 그림">다음</button></div><div class="thumbs">${p.map((y,i)=>`<button data-go="${i}"${i?'':' aria-current="true"'} aria-label="${esc(y.label||i+1+'번째 그림')}"><img src="${esc(pub(y.thumb||y.path))}" alt="" loading="lazy"></button>`).join('')}</div>`:''}</div>`};
+return `<div class="gal"><div class="reel" tabindex="${many?0:-1}" aria-label="${esc(x.title)} 그림 ${p.length}장">${p.map((y,i)=>`<figure><img src="${esc(pub(y.path))}" alt="${esc(y.label||x.title)}" loading="${i?'lazy':'eager'}">${y.label||me?`<figcaption>${y.label?`<span>${esc(y.label)}</span>`:''}${me?`<button class="btn" data-pic="${x.id}" data-i="${i}">${raws()[y.path]?'원본 받기':'줄인 그림 받기'}</button>`:''}</figcaption>`:''}</figure>`).join('')}</div>${many?`<div class="turn"><button class="btn" data-turn="-1" aria-label="이전 그림">이전</button><span class="sub"><b class="now">1</b> / ${p.length}</span><button class="btn" data-turn="1" aria-label="다음 그림">다음</button></div><div class="thumbs">${p.map((y,i)=>`<button data-go="${i}"${i?'':' aria-current="true"'} aria-label="${esc(y.label||i+1+'번째 그림')}"><img src="${esc(pub(y.thumb||y.path))}" alt="" loading="lazy"></button>`).join('')}</div>`:''}</div>`};
 const slide=(g,i)=>{const q=g.querySelector('.reel');q.scrollTo({left:i*q.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 const at=g=>{const q=g.querySelector('.reel');return Math.round(q.scrollLeft/q.clientWidth)};
 const script=t=>(t||'').split(/\n+/).filter(l=>l.trim()).map(l=>/^\s*(#|장면)/.test(l)?`<h2>${esc(l.replace(/^\s*#+\s*/,''))}</h2>`:`<p>${esc(l)}</p>`).join('');
@@ -102,9 +102,12 @@ const look=async(n,m)=>{let head;try{head=(await api(`${at_(n)}/git/ref/heads/${
 const root=(await api(`${at_(n)}/git/commits/${head}`)).tree.sha,t=await api(`${at_(n)}/git/trees/${root}?recursive=1`);
 const files=new Map(t.tree.filter(f=>f.type==='blob').map(f=>[f.path,f])),l=files.get(LIST);
 return{m,head,root,files,data:l?JSON.parse(await(await api(`${at_(n)}/git/blobs/${l.sha}`,{raw:1})).text()):blank()}};
+const found=n=>api(`${at_(n)}/contents/${LIST}`,{method:'PUT',body:{message:'보관함 준비',content:btoa(JSON.stringify(blank())),author:who,committer:who}});
+// 빈 보관함은 파일을 받지 못하므로 첫 파일 전에 목록부터 만든다
+const prep=async n=>{if(store[n].head)return;const m=await info_(n);if(!(await look(n,m)).head)await found(n);store[n]=await look(n,m)};
 const commit=async(n,{edit,puts=[],drops=[]})=>{const m=await info_(n);
 for(let i=0;;i++){const s=await look(n,m);
-if(!s.head){if(i>2)throw Error('보관함을 준비하지 못했어요. 잠시 뒤 다시 해주세요.');await api(`${at_(n)}/contents/${LIST}`,{method:'PUT',body:{message:'보관함 준비',content:btoa(JSON.stringify(blank())),author:who,committer:who}});continue}
+if(!s.head){if(i>2)throw Error('보관함을 준비하지 못했어요. 잠시 뒤 다시 해주세요.');await found(n);continue}
 const d=edit(structuredClone(s.data));
 if(n===SITE&&(d.items.some(hid)||puts.some(p=>!/^files\/(characters|backgrounds)\//.test(p.path))))throw Error('비공개 자료가 공개 보관함에 들어가려고 해서 멈췄어요.');
 const gone=drops.filter(p=>s.files.has(p)),entry=x=>({mode:'100644',type:'blob',...x});
@@ -114,7 +117,7 @@ try{await api(`${at_(n)}/git/refs/heads/${m.default_branch}`,{method:'PATCH',bod
 catch(e){if((e.status===422||e.status===409)&&i<4){await new Promise(r=>setTimeout(r,400*(i+1)));continue}throw e} // 다른 기기가 먼저 저장했으면 최신 목록에 다시 얹는다
 puts.forEach(p=>s.files.set(p.path,p));gone.forEach(p=>s.files.delete(p));store[n]={...s,head:c.sha,root:tree.sha,data:d};return}};
 const b64=b=>new Promise((y,n)=>{const f=new FileReader;f.onload=()=>y(f.result.slice(f.result.indexOf(',')+1));f.onerror=()=>n(f.error);f.readAsDataURL(b)});
-const send=async(k,blob,ext)=>{const path=`files/${k}/${crypto.randomUUID()}.${ext}`,{sha}=await api(`${at_(KIND[k].lock?VAULT:SITE)}/git/blobs`,{method:'POST',body:{content:await b64(blob),encoding:'base64'}});local[path]=URL.createObjectURL(blob);return{path,sha,size:blob.size}};
+const send=async(k,blob,ext)=>{const n=KIND[k]&&!KIND[k].lock?SITE:VAULT;await prep(n);const path=`files/${k}/${crypto.randomUUID()}.${ext}`,{sha}=await api(`${at_(n)}/git/blobs`,{method:'POST',body:{content:await b64(blob),encoding:'base64'}});local[path]=URL.createObjectURL(blob);return{path,sha,size:blob.size}};
 const used=n=>{const s=store[n];return s?Math.max((s.m.size||0)*1024,[...s.files.values()].reduce((a,f)=>a+(f.size||0),0)):0};
 // 같은 자료가 양쪽에 있으면(옮기다 끊긴 경우) 공개된 쪽을 보여준다
 const sync=()=>{const a=store[SITE].data,b=store[VAULT]?.data||blank(),seen=new Set(a.items.map(x=>x.id));
@@ -131,8 +134,15 @@ if(has(from,rec.id)||move.length||want&&had!==[...there].sort().join())try{await
 catch(e){sync();throw Error((to===VAULT?'임시저장은 했지만 공개된 글을 내리지 못해서 아직 공개 상태예요. ':'자료는 저장했지만 마무리하지 못했어요. ')+'한 번 더 저장해 주세요. '+why(e))}};
 const drop=async x=>{const n=has(SITE,x.id)?SITE:VAULT,o=n===SITE?VAULT:SITE,near=l=>l.film_id===x.id||l.item_id===x.id,edit=d=>({...d,items:d.items.filter(y=>y.id!==x.id),links:d.links.filter(l=>!near(l))});
 const drops=[...new Set([x.file_path,x.thumb_path,...(x.info.versions||[]).map(v=>v.path),...pics(x).flatMap(p=>[p.path,p.thumb])].filter(Boolean))];
-await commit(n,{edit,drops});if(has(o,x.id)||store[o].data.links.some(near))await commit(o,{edit})};
-const secret=async(p,type)=>local[p]||(local[p]=URL.createObjectURL(new Blob([await api(`${at_(VAULT)}/contents/${p}`,{raw:1})],{type})));
+await commit(n,{edit,drops});if(has(o,x.id)||store[o].data.links.some(near))await commit(o,{edit});waste.push(...pics(x).map(p=>p.path));await vaultRaw([])};
+const grab=async(n,p,type)=>local[p]||(local[p]=URL.createObjectURL(new Blob([await api(`${at_(n)}/contents/${p}`,{raw:1})],{type})));
+const secret=(p,type)=>grab(VAULT,p,type);
+// 그림 원본: 비공개 목록의 originals에 {공개 그림 경로: {path, name}}로 적어, 공개 목록에는 흔적이 남지 않는다
+const raws=()=>store[VAULT]?.data.originals||{};
+let waste=[]; // 지운 그림의 공개 경로. 원본 정리가 끝날 때까지 기억한다
+const vaultRaw=async add=>{const cut=waste.filter(p=>raws()[p]);if(!add.length&&!cut.length){waste=[];return}
+await commit(VAULT,{puts:add.map(a=>a.raw),drops:cut.map(p=>raws()[p].path),edit:d=>{d.originals={...d.originals};for(const p of cut)delete d.originals[p];for(const a of add)d.originals[a.sent[0].path]={path:a.raw.path,name:a.file.name};return d}});waste=[]};
+const give=(url,name)=>{const a=document.createElement('a');a.href=url;a.download=name.replace(/[\\/:*?"<>|]/g,'_');a.click()};
 
 // ---- 불러오기와 로그인 ----
 const KEY='hwangcheonmun-key',box_=f=>{try{return f()}catch{return null}};
@@ -161,6 +171,7 @@ u.innerHTML=bag.map((p,i)=>`<li>${song?'':`<img src="${esc(p.url||pub(p.thumb||p
 const take=list=>{const song=$('kind').value==='bgm',no=[];for(const f of list){
 if(song?!(f.type==='audio/mpeg'||/\.mp3$/i.test(f.name)):!/^image\/(png|jpeg|webp)$/.test(f.type)){no.push(f.name+': 올릴 수 없는 형식이에요.');continue}
 if(f.size>(song?MAX:PICMAX)){no.push(`${f.name}: ${song?25:50}MB보다 커요.`);continue}
+if(!song&&f.size>MAX&&bag.length<PICS)no.push(`${f.name}: 25MB보다 커서 줄인 그림만 저장하고 원본은 보관하지 않아요.`);
 if(!song&&bag.length>=PICS){no.push(`그림은 한 자료에 ${PICS}장까지예요. 나머지는 넣지 않았어요.`);break}
 bag.push({file:f,url:song?'':URL.createObjectURL(f),label:song?f.name.replace(/\.[^.]+$/,'').slice(0,200):''});dirty=true}
 $('ferr').textContent=no.join(' ');drawBag()};
@@ -174,7 +185,7 @@ $('vis').textContent=c.lock?'나만 볼 수 있어요.':'올리면 누구나 볼
 empty_bag();if(c.pics&&x)bag=pics(x).map(p=>({...p}));
 $('fields').innerHTML=(c.group?`<label>폴더 (캐릭터 이름, 예: 서무관)<input id="f-group" list="groups" maxlength="100" autocomplete="off" value="${esc(x?x.info.group:into)}"></label><datalist id="groups">${groups().map(g=>`<option value="${esc(g)}">`).join('')}</datalist><p class="sub" style="margin-top:6px">같은 폴더 이름을 적으면 한곳에 모여요. 비워 두면 폴더 없이 올라가요.</p>`:'')+(k==='bgm'&&!x?'':`<label>${c.name||'제목'}<input id="f-title" required maxlength="200" value="${esc(x?.title)}"></label>`)+(k==='films'||k==='scenarios'?`<label>제작일<input id="f-date" type="date" required value="${x?.made_on||today()}"></label>`:'')
 +(c.file&&!(k==='bgm'&&!x)?`<label>${x?.file_path?c.file[0]+' 바꾸기 (선택)':c.file[0]}<input id="f-file" type="file"${c.file[1]?` accept="${c.file[1]}"`:''}${x?.file_path?'':' required'}></label>`:'')
-+(c.pics?`<div class="drop" id="drop"><p>그림을 여기로 끌어다 놓거나</p><label class="btn">그림 고르기<input id="f-file" type="file" multiple accept="image/png,image/jpeg,image/webp"></label><p class="sub">PNG, JPG, WebP, 최대 ${PICS}장. 첫 번째 그림이 대표 그림이에요.</p></div><ul id="bag"></ul>`:'')
++(c.pics?`<div class="drop" id="drop"><p>그림을 여기로 끌어다 놓거나</p><label class="btn">그림 고르기<input id="f-file" type="file" multiple accept="image/png,image/jpeg,image/webp"></label><p class="sub">PNG, JPG, WebP, 최대 ${PICS}장. 첫 번째 그림이 대표 그림이에요. 원본은 나만 받을 수 있게 따로 보관해요.</p></div><ul id="bag"></ul>`:'')
 +(k==='bgm'&&!x?`<div class="drop" id="drop"><p>MP3를 여기로 끌어다 놓거나</p><label class="btn">곡 고르기<input id="f-file" type="file" multiple accept="audio/mpeg,.mp3"></label><p class="sub">여러 곡을 고르면 한 곡씩 따로 등록돼요. 분위기와 출처는 모두 같게 들어가요.</p></div><ul id="bag"></ul>`:'')
 +(k==='skills'?'<label>이번 버전에서 바뀐 점<input id="f-change" placeholder="파일을 새로 올릴 때 기록돼요"></label>':'')
 +c.f.map(f=>field(f,x?.info[f[0]])).join('')
@@ -214,8 +225,8 @@ const rec={...(x||fresh_({})),kind:k,title:$('f-title').value.trim(),draft,info}
 let old=[];
 if(c.pics){const fresh=bag.filter(p=>p.file),made=new Map;let sum=0;
 for(const p of fresh.filter(p=>!p.sent)){say(`그림 줄이는 중 ${made.size+1} / ${fresh.length}`);try{const a=await shrink(p.file,1920),t=await shrink(p.file,720);made.set(p,[a,t]);sum+=a.size+t.size}catch{throw Error(`"${p.file.name}" 그림을 읽지 못했어요. 이 그림을 빼거나 다른 파일로 바꿔주세요.`)}}
-room(sum);let n=0;info.images=[];
-for(const p of bag){let{path,thumb}=p;if(p.file){say(`그림 올리는 중 ${++n} / ${fresh.length}`);if(!p.sent){const[a,t]=made.get(p);p.sent=[await send(k,a,EXT[a.type]),await send(k,t,EXT[t.type])]}puts.push(...p.sent);[path,thumb]=p.sent.map(q=>q.path)}info.images.push({path,thumb,label:p.label.trim()})}
+room(sum);if(used(VAULT)+fresh.reduce((a,p)=>a+(p.raw||p.file.size>MAX?0:p.file.size),0)>LIMIT*.95)throw Error('비공개 보관함이 거의 차서 원본을 보관할 수 없어요. 정리가 필요해요.');let n=0;info.images=[];
+for(const p of bag){let{path,thumb}=p;if(p.file){say(`그림 올리는 중 ${++n} / ${fresh.length}`);if(!p.sent){const[a,t]=made.get(p);p.sent=[await send(k,a,EXT[a.type]),await send(k,t,EXT[t.type])]}if(!p.raw&&p.file.size<=MAX)p.raw=await send('originals',p.file,EXT[p.file.type]);puts.push(...p.sent);[path,thumb]=p.sent.map(q=>q.path)}info.images.push({path,thumb,label:p.label.trim()})}
 rec.file_path=info.images[0].path;rec.thumb_path=info.images[0].thumb;say('저장하는 중');
 if(x){const keep=info.images.map(p=>p.path);old=pics(x).filter(p=>!keep.includes(p.path)).flatMap(p=>[p.path,p.thumb]).filter(Boolean)}}
 if(f){room(f.size);say('파일 올리는 중');const q=await send(k,f,(/\.([a-z0-9]{1,8})$/i.exec(f.name)||[,'bin'])[1].toLowerCase());puts.push(q);rec.file_path=q.path;say('저장하는 중');
@@ -223,6 +234,7 @@ if(k==='bgm')info.length=await seconds(f);
 if(k==='skills'){const v=info.versions||[];info.versions=[{v:(v[0]?.v||0)+1,note:$('f-change').value.trim(),at:today(),path:rec.file_path,name:f.name},...v]}
 else if(x)old=[x.file_path].filter(Boolean)}
 await keep(rec,{puts,drops:old,want:k==='films'?[...document.querySelectorAll('[name=link]:checked')].map(y=>y.value):undefined});
+if(c.pics){waste.push(...old);try{await vaultRaw(bag.filter(p=>p.raw))}catch(e){sync();throw Error('그림은 저장했지만 원본을 보관하지 못했어요. 한 번 더 저장해 주세요. '+why(e))}}
 dirty=false;empty_bag();$('dlg').close();
 const to=c.lock?k:'item-'+rec.id;sync();if(location.hash.slice(1)!==to)location.hash=to;else draw();
 toast(draft?'임시저장했어요. 나만 볼 수 있어요.':c.lock?'저장했어요. 나만 볼 수 있어요.':'저장했어요. 방문자 화면에는 몇 분 뒤에 보여요.');
@@ -243,7 +255,9 @@ if(d.turn){const g=b.closest('.gal'),n=g.querySelectorAll('figure').length;slide
 if(d.add)open(d.add);if(d.into)open('characters',null,d.into);if(d.rename)await rename(d.rename);if(d.edit){const x=get(d.edit);open(x.kind,x)}if(d.del)await del(get(d.del));
 if(d.copy)try{await navigator.clipboard.writeText(get(d.copy).info.prompt);toast('프롬프트를 복사했어요.')}catch{toast('복사하지 못했어요. 글을 직접 선택해 주세요.')}
 if(d.tube){const f=document.createElement('iframe');f.className='play';f.src=`https://www.youtube-nocookie.com/embed/${d.tube}?autoplay=1&rel=0`;f.title='영상';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';b.replaceWith(f)}
-if(d.down){const v=get(d.down).info.versions[d.i],a=document.createElement('a');a.href=await secret(v.path,'application/octet-stream');a.download=v.name;a.click()}
+if(d.down){const v=get(d.down).info.versions[d.i];give(await secret(v.path,'application/octet-stream'),v.name)}
+if(d.song){const x=get(d.song);give(await secret(x.file_path,'audio/mpeg'),x.title+'.mp3')}
+if(d.pic){const x=get(d.pic),p=pics(x)[d.i],o=raws()[p.path];b.disabled=true;try{o?give(await secret(o.path,'application/octet-stream'),o.name):give(await grab(SITE,p.path,'image/webp'),`${x.title}${p.label?' '+p.label:''}.${p.path.split('.').pop()}`)}finally{b.disabled=false}}
 if(d.play){const on=playing===b;stop();if(on)return;playing=b;b.setAttribute('aria-pressed','true');b.innerHTML=STOP;b.setAttribute('aria-label',b.getAttribute('aria-label').replace(/듣기$/,'멈추기'));const u=await secret(get(d.play).file_path,'audio/mpeg');if(playing!==b)return;audio.src=u;bar().disabled=false;await audio.play()}
 }catch(x){if(x.name==='AbortError')return;console.error(x);if(d.play)stop();toast(why(x))}});
 document.addEventListener('input',e=>{const t=e.target;if(t.className==='seek'&&t===bar()&&audio.duration)audio.currentTime=t.value/1000*audio.duration;
