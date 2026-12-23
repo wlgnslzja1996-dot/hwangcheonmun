@@ -1,30 +1,6 @@
 {
  "items": [
   {
-   "id": "10cc363e-329f-443e-aa59-c114547636dc",
-   "created_at": "2026-12-23T05:25:11.419Z",
-   "kind": "characters",
-   "title": "서무관",
-   "draft": false,
-   "info": {
-    "role": "주인공_찐따",
-    "nature": "소심",
-    "look": "음침",
-    "prompt": "Japanese TV anime character design sheet (settei) style, very thin delicate\nlineart, dark brown lines, flat muted colors, minimal shading.\n\nFull-body illustration of one original male character, 17 years old,\nslightly short height (167 cm), 6.5 heads tall, small head, porcelain-white fair skin,\nvery thin slender youthful build, narrow sloping shoulders, slim arms, thin wrists,\nslender neck, soft normally filled cheeks with a smooth youthful jawline,\nnatural-sized hands and feet, believable anatomy with subtle stylization.\n\nFace and hair: black messy overgrown shaggy layered hair covering the ears,\ntousled crown, uneven flicked-out ends, simplified into large clean clumps,\nlong heavy bangs falling past the eyes, both eyes completely hidden behind\nthe bangs, eye shape and iris color not visible, simple thin-framed glasses\nworn under the bangs with the lower rims visible on the nose,\ntimid expression with a small closed mouth, slightly lowered chin.\n\nOutfit: white short-sleeved school uniform shirt with a pointed collar, regular fit,\nworn untucked, thin navy piping on the sleeve hems and plain chest pocket,\na plain blank navy name tag on the chest, simple solid charcoal-black necktie,\nno outer layer, plain waist covered by the shirt hem, dark navy straight-leg\nschool trousers, simple plain black sneakers, no other accessories.\nLarge plain areas of fabric.\n\nPose: three-quarter front view, standing timidly with shoulders drawn slightly\ninward, one hand holding the opposite forearm, feet close together.\n\nColoring: one subtle shadow tone close to the base color, in large simple\nshapes, only a few long flowing fabric folds, no gradients, no highlights.\n\nPlain pure white background, full body visible from head to toe,\nempty space above the head and below the feet, single character.",
-    "images": [
-     {
-      "path": "files/characters/0597429c-ef08-437a-bbfb-5f9a75bf865c.webp",
-      "thumb": "files/characters/97bdd9f1-201a-4104-95ea-923d1fcd7a59.webp",
-      "label": "서무관_ 단독샷"
-     }
-    ],
-    "group": "01_서무관"
-   },
-   "made_on": "2026-12-23",
-   "file_path": "files/characters/0597429c-ef08-437a-bbfb-5f9a75bf865c.webp",
-   "thumb_path": "files/characters/97bdd9f1-201a-4104-95ea-923d1fcd7a59.webp"
-  },
-  {
    "id": "ac6cebb7-b411-43bb-a29f-03cc6e9a2c45",
    "created_at": "2026-12-23T05:43:53.099Z",
    "kind": "characters",
