@@ -104,6 +104,31 @@
    "made_on": "2026-12-23",
    "file_path": "files/characters/b41a0f6e-08b4-44d1-8187-723d6883b86a.webp",
    "thumb_path": "files/characters/1a07dcf6-ff16-4cc1-a707-dae1fae05987.webp"
+  },
+  {
+   "id": "dba912fb-b5b2-47da-9cd3-434c2ff7bd62",
+   "created_at": "2026-12-23T09:17:36.366Z",
+   "kind": "characters",
+   "title": "서무관_v03",
+   "draft": false,
+   "info": {
+    "role": "주인공_성장",
+    "nature": "궁금증 많음",
+    "look": "서무관 (17세, 남, 185cm) · 덩치가 커진 모습  체형: 머리가 작고 어깨가 아주 넓은 역삼각형 체격이다. 목이 굵고 가슴과 등이 넓으며, 허리와 골반은 좁다. 팔은 단단한 근육질이고 다리가 길다. 피부는 백옥처럼 하얗고 붉은기가 없다.  머리: 두상에 붙을 만큼 아주 짧은 검은 머리. 앞머리는 이마 위쪽에서 톱니처럼 들쭉날쭉하게 끝나고, 정수리와 뒤쪽에 짧은 끝이 살짝 삐친다. 귀와 목덜미가 완전히 드러난다.  얼굴: 갸름하고 긴 얼굴에 턱선이 날카롭고 콧대가 곧다. 눈썹은 곧고 적당히 도톰하며 바깥으로 갈수록 올라간다. 눈은 가로로 길고 날카로우며, 붉은 단색 눈동자에 세로로 긴 동공이다.  표정과 자세: 입을 다문 채 옅게 웃으며 의미심장한 눈빛으로 바라본다. 두 손을 바지 주머니에 넣고 어깨를 편 채 여유롭게 서 있다.  의상: 소매 끝에 남색 선이 있는 흰 반팔 교복 셔츠를 바지 밖으로 꺼내 입었다. 무늬 없는 남색 넥타이, 남색 일자 바지, 검은 운동화 차림이다.",
+    "prompt": "Japanese TV anime character design sheet (settei) style, very thin delicate\nlineart, dark brown lines, flat muted colors, minimal shading.\n\nUse the first attached image as the reference only for the body: its shoulder width,\nsmall head, sturdy neck, long torso and overall proportions. Use the second attached\nimage as the exact reference only for the hairstyle: match its very short length, smooth\nrounded outline close to the skull, and short jagged fringe as closely as possible. Use\nthe third attached image as the close reference only for the facial features: face shape,\neyes, eyebrows, nose and lips. Do not take the hair from the first or third image. Do not\ncopy the clothes, bag, lettering, scar, thick eyebrows, freckles, open mouth, skin color,\nother people, icons, background, shading or line style from any image.\n\nHairstyle, very important: very short cropped black hair lying close to the skull, with\nalmost no volume, so the natural round shape of the head is clearly visible. The hair\nlies flat and smooth from the crown toward the front, only slightly longer on top. The\nshort fringe falls straight forward and ends around the middle of the forehead, well\nabove the eyebrows, splitting into thin, separate, pointed tips of uneven length with\nsmall gaps of bare forehead between them. The sides are cropped tight to the temples,\nears fully exposed, with short pointed sideburns. The back is equally short and close to\nthe head, with only a few tiny pointed tips sticking out behind the ears, and a clean,\nfully visible nape. The outline is smooth",
+    "group": "01_서무관",
+    "images": [
+     {
+      "path": "files/characters/35f46604-df55-4f9d-ba83-e4678605cb53.webp",
+      "thumb": "files/characters/53bc44cd-c1e2-489c-a200-33407cc99f9d.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2026-12-23",
+   "file_path": "files/characters/35f46604-df55-4f9d-ba83-e4678605cb53.webp",
+   "thumb_path": "files/characters/53bc44cd-c1e2-489c-a200-33407cc99f9d.webp"
   }
  ],
  "links": []
