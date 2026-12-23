@@ -1,1 +1,27 @@
-{"items":[],"links":[]}
+{
+ "items": [
+  {
+   "id": "3b989a9f-e7ea-473a-804f-c393d169a6bf",
+   "created_at": "2026-12-23T03:41:22.453Z",
+   "kind": "backgrounds",
+   "title": "ㄴㄴ",
+   "draft": false,
+   "info": {
+    "when": "ㄴㄴ",
+    "look": "ㄴㄴ",
+    "prompt": "ㄴㄴ",
+    "images": [
+     {
+      "path": "files/backgrounds/f9a5933e-ea71-4715-9e9c-b6a28131c6da.webp",
+      "thumb": "files/backgrounds/5e75ad60-c4e1-4126-b854-3599137900a7.webp",
+      "label": ""
+     }
+    ]
+   },
+   "made_on": "2026-12-23",
+   "file_path": "files/backgrounds/f9a5933e-ea71-4715-9e9c-b6a28131c6da.webp",
+   "thumb_path": "files/backgrounds/5e75ad60-c4e1-4126-b854-3599137900a7.webp"
+  }
+ ],
+ "links": []
+}
