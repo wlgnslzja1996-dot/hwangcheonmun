@@ -1,31 +1,6 @@
 {
  "items": [
   {
-   "id": "1064eb4c-0b12-4f47-a28c-ac027d179ce8",
-   "created_at": "2026-12-23T08:02:50.408Z",
-   "kind": "characters",
-   "title": "서무관_v01_캐릭터 시트",
-   "draft": false,
-   "info": {
-    "role": "주인공_찐따",
-    "nature": "소심",
-    "look": "서무관 (17세, 남, 167cm)  아주 마른 체형에 어깨가 좁고 팔다리가 가늘다. 피부는 백옥처럼 하얗고, 몸과 달리 얼굴은 야위어 보이지 않는다. 덥수룩하고 지저분한 검은 머리가 눈을 완전히 가리며, 앞머리 아래로 검은 뿔테 안경이 반쯤 드러난다. 작은 입을 꾹 다문 채 고개를 살짝 숙이고 있어 소심한 인상을 준다.  소매 끝에 남색 선이 들어간 흰 반팔 교복 셔츠를 바지 밖으로 꺼내 입었다. 무늬 없는 남색 넥타이와 남색 일자 바지에 검은 운동화를 신었다.",
-    "prompt": "Japanese TV anime character design sheet (settei) style, very thin delicate\nlineart, dark brown lines, flat muted colors, minimal shading.\n\nMOST IMPORTANT RULE, applies to every drawing of the character: the character's eyes\nare never drawn. The upper face is always covered by a solid mass of long, messy black\nbangs with no gaps, hanging down over the upper part of his glasses, in this exact\nposition in every view and every expression. No eyes, pupils, eyelids, eyelashes,\nclosed-eye lines or eyebrows anywhere. The lower part of the black glasses frames shows\nbelow the bangs, with fully opaque, flat blank lenses with nothing drawn inside them.\n\nUse the attached image as the exact reference for the character and art style.\nKeep the same face, hairstyle, body proportions, outfit and line thickness.\nDo not copy its pose, its image format or any text, watermark or stray mark in it.\n\nCreate a character model sheet of this same male character, 4:3 landscape\nlayout, narrow outer margins, compact and evenly organized.\nUpper area, about 54 percent of the height: the left 60 percent of the width shows\nfour full-body turnaround views in one row, placed close together without touching;\nthe right 40 percent shows six facial expressions in a grid of 3 columns and 2 rows.\nLower area, about 46 percent of the height: one row of three large rectangular boxes\nwith very thin light gray outlines and narrow gaps. Left box, 16 percent of the width:\ncolor palette. Middle box, 54 percent of the width: outfit parts. Right box,\n30 percent of the width: blank. The contents of the left and middle boxes are drawn\nlarge and fill most of their box.\nIdentical character design in every drawing, no drawings overlapping.\n\nCharacter: 17 years old, average height (167 cm), same head-to-body ratio as the\nreference, porcelain white skin, very thin slender youthful build, narrow shoulders,\nslim arms, slim neck, long thin legs, natural-sized hands and feet, believable anatomy\nwith subtle stylization.\n\nFace and hair: messy,",
-    "group": "01_서무관",
-    "images": [
-     {
-      "path": "files/characters/64851253-4775-4844-a55a-516d65a5e1a4.webp",
-      "thumb": "files/characters/69bc3d37-f75c-4465-b836-648dffa5b386.webp",
-      "label": "캐릭터 시트"
-     }
-    ],
-    "more": true
-   },
-   "made_on": "2026-12-23",
-   "file_path": "files/characters/64851253-4775-4844-a55a-516d65a5e1a4.webp",
-   "thumb_path": "files/characters/69bc3d37-f75c-4465-b836-648dffa5b386.webp"
-  },
-  {
    "id": "84b489f7-8dd8-4496-a1a5-b295fe2cda79",
    "created_at": "2026-12-23T08:37:08.647Z",
    "kind": "characters",
