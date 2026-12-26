@@ -1,35 +1,4 @@
 {
- "items": [
-  {
-   "id": "980ec6fb-9457-4e2f-b88e-8cd92a4a0980",
-   "created_at": "2026-12-23T09:19:58.270Z",
-   "kind": "characters",
-   "title": "서무관_v03_시트",
-   "draft": false,
-   "info": {
-    "role": "주인공_성장",
-    "nature": "궁금증 많음",
-    "look": "서무관 (17세, 남, 185cm) · 덩치가 커진 모습  체형: 머리가 작고 어깨가 아주 넓은 역삼각형 체격이다. 목이 굵고 가슴과 등이 넓으며, 허리와 골반은 좁다. 팔은 단단한 근육질이고 다리가 길다. 피부는 백옥처럼 하얗고 붉은기가 없다.  머리: 두상에 붙을 만큼 아주 짧은 검은 머리. 앞머리는 이마 위쪽에서 톱니처럼 들쭉날쭉하게 끝나고, 정수리와 뒤쪽에 짧은 끝이 살짝 삐친다. 귀와 목덜미가 완전히 드러난다.  얼굴: 갸름하고 긴 얼굴에 턱선이 날카롭고 콧대가 곧다. 눈썹은 곧고 적당히 도톰하며 바깥으로 갈수록 올라간다. 눈은 가로로 길고 날카로우며, 붉은 단색 눈동자에 세로로 긴 동공이다.  표정과 자세: 입을 다문 채 옅게 웃으며 의미심장한 눈빛으로 바라본다. 두 손을 바지 주머니에 넣고 어깨를 편 채 여유롭게 서 있다.  의상: 소매 끝에 남색 선이 있는 흰 반팔 교복 셔츠를 바지 밖으로 꺼내 입었다. 무늬 없는 남색 넥타이, 남색 일자 바지, 검은 운동화 차림이다.",
-    "prompt": "Japanese TV anime character design sheet (settei) style, very thin delicate\nlineart, dark brown lines, flat muted colors, minimal shading.\n\nEye shape, the same in every drawing: long, narrow, sharp eyes, much wider than tall,\nwith a strong dark upper eyelid line and a pointed outer corner that sits higher than the\ninner corner, one thin eyelid crease above. Small irises, the top third hidden under the\nupper eyelid, white visible on both sides, solid flat red in one single color with a thin\nvertical slit pupil. The eyes stay long and pointed in every expression, never round.\n\nUse the first attached image as the exact reference for the character, body and art\nstyle, and the second attached image as the exact reference for the face, eyes, eyebrows\nand hair. Keep the same face, hairstyle, body proportions, outfit and line thickness.\nDo not copy the pose, the image format or any text, watermark or stray mark in them.\n\nCreate a character model sheet of this same male character, 4:3 landscape\nlayout, narrow outer margins, compact and evenly organized.\nUpper area, about 54 percent of the height: the left 60 percent of the width shows\nfour full-body turnaround views in one row, placed close together without touching;\nthe right 40 percent shows six facial expressions in a grid of 3 columns and 2 rows.\nLower area, about 46 percent of the height: one row of three large rectangular boxes\nwith very thin light gray outlines and narrow gaps. Left box, 16 percent of the width:\ncolor palette. Middle box, 54 percent of the width: outfit parts. Right box,\n30 percent of the width: blank. The contents of the left and middle boxes are drawn\nlarge and fill most of their box.\nIdentical character design in every drawing, no drawings overlapping.\n\nCharacter: 17 years old, very tall (185 cm), same head-to-body ratio as the reference,\nsmall head, porcelain white skin, athletic, solid build with extremely broad, straight\nshoulders about three head-widths across, wide chest and upper back narrowing to a trim\nwaist and narrow hips, sturdy neck, firm toned arms, long strong legs, natural-sized\nhands and feet, believable anatomy with subtle stylization.\n\nFace and hair: very short cropped black hair lying close to the skull with almost no\nvolume, the round shape of the head clearly visible, only a few tiny pointed tips along\nthe crown and back; a short, straight-falling fringe ending at the upper forehead, well\nabove the eyebrows, with a jagged",
-    "group": "01_서무관",
-    "images": [
-     {
-      "path": "files/characters/ffebcbc5-4480-40c9-929d-a574ae1cb10a.webp",
-      "thumb": "files/characters/22f9eeae-cdd1-42d1-b7d9-5d08b114fb23.webp",
-      "label": ""
-     },
-     {
-      "path": "files/characters/d14c2dde-f73b-4c9d-be4f-621d890db659.webp",
-      "thumb": "files/characters/6598d665-6794-4b80-8426-cef3ddf219f5.webp",
-      "label": ""
-     }
-    ],
-    "more": true
-   },
-   "made_on": "2026-12-23",
-   "file_path": "files/characters/ffebcbc5-4480-40c9-929d-a574ae1cb10a.webp",
-   "thumb_path": "files/characters/22f9eeae-cdd1-42d1-b7d9-5d08b114fb23.webp"
-  }
- ],
+ "items": [],
  "links": []
 }
