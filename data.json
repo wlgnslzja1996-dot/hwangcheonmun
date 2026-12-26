@@ -1,31 +1,6 @@
 {
  "items": [
   {
-   "id": "84b489f7-8dd8-4496-a1a5-b295fe2cda79",
-   "created_at": "2026-12-23T08:37:08.647Z",
-   "kind": "characters",
-   "title": "서무관_v02",
-   "draft": false,
-   "info": {
-    "role": "주인공_소년",
-    "nature": "궁금증 많음",
-    "look": "서무관 (17세, 남, 167cm) · 안경을 벗은 모습  체형: 아주 마른 체형으로 어깨가 좁고 팔다리가 길고 가늘다. 피부는 백옥처럼 하얗고 붉은기가 없으며, 얼굴은 야위어 보이지 않는다.  머리: 목을 덮는 검은 중단발. 가운데 근처에서 갈라져 이마가 드러나고, 앞머리가 얼굴 양옆으로 흘러내린다. 층이 많고 끝은 바깥으로 뾰족하게 뻗친다.  눈: 눈꼬리가 살짝 올라간 아몬드형 눈에 윗눈꺼풀이 나른하게 내려와 있다. 눈동자는 붉은 단색에 세로로 긴 동공이며, 눈썹은 가늘고 길다.  표정과 자세: 한쪽 입꼬리를 올려 옅게 웃지만 눈빛은 의미심장하다. 두 손을 바지 주머니에 넣고 상체를 살짝 뒤로 젖힌 채 여유롭게 서 있다.  의상: 소매 끝에 남색 선이 있는 흰 반팔 교복 셔츠를 바지 밖으로 꺼내 입었다. 무늬 없는 남색 넥타이, 남색 일자 바지, 검은 운동화 차림이다.",
-    "prompt": "Japanese TV anime character design sheet (settei) style, very thin delicate\nlineart, dark brown lines, flat muted colors, minimal shading.\n\nUse the first attached image as the reference only for the art style, line thickness,\nbody proportions and school uniform. Use the second attached image as the exact reference\nfor the hairstyle and the shape of the eyes: match its parting, layers, length, outward\nflicks and loose strands closely. Do not copy its eyebrows; draw them much thinner. Do\nnot copy the glasses, earring, clothes, poses, mouth, icons or any stray mark from\neither image.\n\nHairstyle, the most important detail: medium-long layered black hair reaching the base\nof the neck. It is parted slightly off-center; the front hair lifts at the roots, sweeps\nup and back, then curves down along both sides of the forehead like open curtains,\nleaving the forehead clearly visible. Three distinct layers: the first ends at the\ncheekbones, the second at the jaw, the third at the neck and shirt collar. Every layer\nends in separate, tapered, pointed locks that curve outward like small hooks, giving a\nwide, spiky, feathered outline around the jaw and neck. The side hair covers the top of\nthe ears and leaves the earlobes visible. A few thin loose strands fall beside",
-    "group": "01_서무관",
-    "images": [
-     {
-      "path": "files/characters/245e69c6-046e-4f9e-a668-a419cdcdfef3.webp",
-      "thumb": "files/characters/0e565abd-1214-41db-bfee-dcf0bf04669b.webp",
-      "label": ""
-     }
-    ],
-    "more": true
-   },
-   "made_on": "2026-12-23",
-   "file_path": "files/characters/245e69c6-046e-4f9e-a668-a419cdcdfef3.webp",
-   "thumb_path": "files/characters/0e565abd-1214-41db-bfee-dcf0bf04669b.webp"
-  },
-  {
    "id": "0ee07a35-a0d8-4ab4-8275-0f26b130b87c",
    "created_at": "2026-12-23T08:54:16.591Z",
    "kind": "characters",
