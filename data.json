@@ -22,6 +22,29 @@
    "made_on": "2026-12-31",
    "file_path": "files/backgrounds/a28014df-ea55-4ecd-94b9-69e1f1c36081.webp",
    "thumb_path": "files/backgrounds/f1c88ef7-70f0-423f-9b49-05173766984e.webp"
+  },
+  {
+   "id": "7465d7d7-b4a5-4811-95db-a4d7a92f0f99",
+   "created_at": "2026-12-31T03:38:11.263Z",
+   "kind": "backgrounds",
+   "title": "한강_v01",
+   "draft": false,
+   "info": {
+    "when": "2020년 한강",
+    "look": "오퍼스 5.6 / 나노바나나 2.1",
+    "prompt": "anime background art, semi-realistic hand-painted digital painting, no black outlines, visible brush texture, detailed foreground with simplified distant shapes, natural slightly muted colors, balanced soft contrast, clear daylight from the sun as the single light source, soft-edged shadows with a slight blue tint, pale blue sky with a few thin clouds, accurate perspective, light",
+    "images": [
+     {
+      "path": "files/backgrounds/093e91d2-bd94-4a2a-989a-6a720b6cb82d.webp",
+      "thumb": "files/backgrounds/836bb23f-3d78-457e-8aaa-9c8af0ef590a.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2026-12-31",
+   "file_path": "files/backgrounds/093e91d2-bd94-4a2a-989a-6a720b6cb82d.webp",
+   "thumb_path": "files/backgrounds/836bb23f-3d78-457e-8aaa-9c8af0ef590a.webp"
   }
  ],
  "links": []
