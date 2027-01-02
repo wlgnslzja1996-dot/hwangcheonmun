@@ -120,6 +120,31 @@
    "made_on": "2027-01-02",
    "file_path": "files/characters/417fe8bf-1b6f-4cc3-8158-7cfc3b37e5d8.webp",
    "thumb_path": "files/characters/01c9a5b8-b1e1-4c8c-8f8b-39f7e7b629e3.webp"
+  },
+  {
+   "id": "f9207683-ee08-4121-b655-735470c63973",
+   "created_at": "2027-01-02T02:14:45.798Z",
+   "kind": "characters",
+   "title": "원하청이_月下淸怡",
+   "draft": false,
+   "info": {
+    "role": "원귀를 큰무당에게 인도해 승천을 돕는 자_ 사신01",
+    "nature": "온화한 성품에 자신감이 넘치는 인물",
+    "look": "원하청이_月下淸怡_ 달 월, 아래 하, 맑을 청, 기쁠 이_ 달빛 아래 맑은 마음으로 넋을 달래는 자",
+    "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in every view, no high or",
+    "group": "원하청이",
+    "images": [
+     {
+      "path": "files/characters/94e49acc-df44-4afa-bbe8-ab2e974b84dc.webp",
+      "thumb": "files/characters/2ed9a953-6f68-4b34-af41-21697464f4b0.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2027-01-02",
+   "file_path": "files/characters/94e49acc-df44-4afa-bbe8-ab2e974b84dc.webp",
+   "thumb_path": "files/characters/2ed9a953-6f68-4b34-af41-21697464f4b0.webp"
   }
  ],
  "links": []
