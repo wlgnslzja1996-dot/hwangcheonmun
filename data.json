@@ -145,6 +145,31 @@
    "made_on": "2027-01-02",
    "file_path": "files/characters/94e49acc-df44-4afa-bbe8-ab2e974b84dc.webp",
    "thumb_path": "files/characters/2ed9a953-6f68-4b34-af41-21697464f4b0.webp"
+  },
+  {
+   "id": "61c7a694-0621-492b-8442-ee5b6b0e9b66",
+   "created_at": "2027-01-02T02:23:26.728Z",
+   "kind": "characters",
+   "title": "태음지유_太陰之遊",
+   "draft": false,
+   "info": {
+    "role": "원귀를 큰무당에게 인도해 승천을 돕는 자_ 사신04",
+    "nature": "놀기를 좋아하지만, 얌전히 놀기보다 짓궂은 장난을 즐긴다",
+    "look": "태음지유_太陰之遊_ 클 태, 그늘 음, 갈 지, 놀 유_ 달과 벗하여 노니는 사람",
+    "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in every view,",
+    "group": "태음지우",
+    "images": [
+     {
+      "path": "files/characters/252feeee-83f9-455c-948c-cf6436871585.webp",
+      "thumb": "files/characters/a3d85288-5af6-47f9-9844-bae17f221946.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2027-01-02",
+   "file_path": "files/characters/252feeee-83f9-455c-948c-cf6436871585.webp",
+   "thumb_path": "files/characters/a3d85288-5af6-47f9-9844-bae17f221946.webp"
   }
  ],
  "links": []
