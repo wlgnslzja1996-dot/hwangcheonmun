@@ -1,29 +1,6 @@
 {
  "items": [
   {
-   "id": "bfcdbf2f-2097-4afa-8b10-d518b9b5b738",
-   "created_at": "2026-12-31T03:33:23.379Z",
-   "kind": "backgrounds",
-   "title": "도심_전체_v01",
-   "draft": false,
-   "info": {
-    "when": "2020년 도심",
-    "look": "오퍼스5.6 / 나노바나나 2.1 사용",
-    "prompt": "anime background art, semi-realistic hand-painted digital painting, no black outlines, visible brush texture, detailed foreground with simplified distant shapes, natural slightly muted colors, balanced soft contrast, clear daylight from the sun as the single light source, soft-edged shadows with a slight blue tint, pale blue sky with a few thin clouds, accurate perspective, light",
-    "images": [
-     {
-      "path": "files/backgrounds/a28014df-ea55-4ecd-94b9-69e1f1c36081.webp",
-      "thumb": "files/backgrounds/f1c88ef7-70f0-423f-9b49-05173766984e.webp",
-      "label": "도심_전체_v01"
-     }
-    ],
-    "more": true
-   },
-   "made_on": "2026-12-31",
-   "file_path": "files/backgrounds/a28014df-ea55-4ecd-94b9-69e1f1c36081.webp",
-   "thumb_path": "files/backgrounds/f1c88ef7-70f0-423f-9b49-05173766984e.webp"
-  },
-  {
    "id": "41fab88c-793f-4c61-a323-3fb657963764",
    "created_at": "2027-01-02T01:25:08.449Z",
    "kind": "characters",
