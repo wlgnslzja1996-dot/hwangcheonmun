@@ -45,6 +45,31 @@
    "made_on": "2026-12-31",
    "file_path": "files/backgrounds/093e91d2-bd94-4a2a-989a-6a720b6cb82d.webp",
    "thumb_path": "files/backgrounds/836bb23f-3d78-457e-8aaa-9c8af0ef590a.webp"
+  },
+  {
+   "id": "41fab88c-793f-4c61-a323-3fb657963764",
+   "created_at": "2027-01-02T01:25:08.449Z",
+   "kind": "characters",
+   "title": "서무관_v01",
+   "draft": false,
+   "info": {
+    "role": "주인공",
+    "nature": "소심한 찐다",
+    "look": "",
+    "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in",
+    "group": "서무관",
+    "images": [
+     {
+      "path": "files/characters/70c20df7-a3a7-47f0-8ffb-35fb4f6d500d.webp",
+      "thumb": "files/characters/31480b08-0d3a-43bb-b1d1-ceb68fa82c48.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2027-01-02",
+   "file_path": "files/characters/70c20df7-a3a7-47f0-8ffb-35fb4f6d500d.webp",
+   "thumb_path": "files/characters/31480b08-0d3a-43bb-b1d1-ceb68fa82c48.webp"
   }
  ],
  "links": []
