@@ -95,6 +95,31 @@
    "made_on": "2027-01-02",
    "file_path": "files/characters/51aea7a6-fe12-4cd5-ae1b-f28992fdcf42.webp",
    "thumb_path": "files/characters/d59109fc-e462-424b-8e33-7a762b51e221.webp"
+  },
+  {
+   "id": "86f0ea82-a31e-4dbe-a0a1-4ef4d76e5a47",
+   "created_at": "2027-01-02T01:51:55.091Z",
+   "kind": "characters",
+   "title": "백무강_魄武剛",
+   "draft": false,
+   "info": {
+    "role": "원귀를 큰무당에게 인도해 승천을 돕는 자_ 사신03",
+    "nature": "거침없는 기백과 야성미를 지닌 호방한 장군",
+    "look": "백무강_魄武剛_ 넋백, 굳셀 무, 굳셀 강",
+    "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in every view, no high or low angle, no foreshortening.\n\nPROPORTIONS:",
+    "group": "백무강",
+    "images": [
+     {
+      "path": "files/characters/417fe8bf-1b6f-4cc3-8158-7cfc3b37e5d8.webp",
+      "thumb": "files/characters/01c9a5b8-b1e1-4c8c-8f8b-39f7e7b629e3.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2027-01-02",
+   "file_path": "files/characters/417fe8bf-1b6f-4cc3-8158-7cfc3b37e5d8.webp",
+   "thumb_path": "files/characters/01c9a5b8-b1e1-4c8c-8f8b-39f7e7b629e3.webp"
   }
  ],
  "links": []
