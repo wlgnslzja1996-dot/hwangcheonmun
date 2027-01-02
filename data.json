@@ -199,7 +199,46 @@
    "made_on": "2027-01-02",
    "file_path": "files/characters/0a629064-d856-4cd1-9a33-871b23c5c9e5.webp",
    "thumb_path": "files/characters/d681129b-46e1-4704-9000-dfdd2e0892ff.webp"
+  },
+  {
+   "id": "6ff7d235-3b82-4cf2-a4c1-6bea4bdbb7ca",
+   "created_at": "2027-01-02T07:47:30.177Z",
+   "kind": "films",
+   "title": "00_예고편",
+   "draft": false,
+   "info": {
+    "url": "https://www.youtube.com/watch?v=6-9A5Cj48i8",
+    "length": "",
+    "summary": "",
+    "note": ""
+   },
+   "made_on": "2026-12-31"
   }
  ],
- "links": []
+ "links": [
+  {
+   "film_id": "6ff7d235-3b82-4cf2-a4c1-6bea4bdbb7ca",
+   "item_id": "cf55b579-eeac-4af5-84bc-ea25b5c89ab5"
+  },
+  {
+   "film_id": "6ff7d235-3b82-4cf2-a4c1-6bea4bdbb7ca",
+   "item_id": "23bac797-5377-4f3b-83c1-f1a365c72713"
+  },
+  {
+   "film_id": "6ff7d235-3b82-4cf2-a4c1-6bea4bdbb7ca",
+   "item_id": "61c7a694-0621-492b-8442-ee5b6b0e9b66"
+  },
+  {
+   "film_id": "6ff7d235-3b82-4cf2-a4c1-6bea4bdbb7ca",
+   "item_id": "f9207683-ee08-4121-b655-735470c63973"
+  },
+  {
+   "film_id": "6ff7d235-3b82-4cf2-a4c1-6bea4bdbb7ca",
+   "item_id": "7376f71f-5dac-402f-b81a-f665cc2e11f3"
+  },
+  {
+   "film_id": "6ff7d235-3b82-4cf2-a4c1-6bea4bdbb7ca",
+   "item_id": "41fab88c-793f-4c61-a323-3fb657963764"
+  }
+ ]
 }
