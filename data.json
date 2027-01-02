@@ -70,6 +70,31 @@
    "made_on": "2027-01-02",
    "file_path": "files/characters/70c20df7-a3a7-47f0-8ffb-35fb4f6d500d.webp",
    "thumb_path": "files/characters/31480b08-0d3a-43bb-b1d1-ceb68fa82c48.webp"
+  },
+  {
+   "id": "7376f71f-5dac-402f-b81a-f665cc2e11f3",
+   "created_at": "2027-01-02T01:41:47.760Z",
+   "kind": "characters",
+   "title": "서유하_徐幽霞",
+   "draft": false,
+   "info": {
+    "role": "천도현을 서포트하며 천도현의 여정에 서포트를 하는 인물, 또한 숨겨진 비밀을 들고있는 인물",
+    "nature": "차도녀 스타일",
+    "look": "서유하_徐幽霞_ 천천히 할 서, 그윽할 유, 노을 하_ 저승에 천천히 번지는 노을 / 노을은 낮과 밤 사이에 지는 빛, \"이승과 저승의 경계에 서 있는 사람\"",
+    "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in every view, no high or",
+    "group": "서유하",
+    "images": [
+     {
+      "path": "files/characters/51aea7a6-fe12-4cd5-ae1b-f28992fdcf42.webp",
+      "thumb": "files/characters/d59109fc-e462-424b-8e33-7a762b51e221.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2027-01-02",
+   "file_path": "files/characters/51aea7a6-fe12-4cd5-ae1b-f28992fdcf42.webp",
+   "thumb_path": "files/characters/d59109fc-e462-424b-8e33-7a762b51e221.webp"
   }
  ],
  "links": []
