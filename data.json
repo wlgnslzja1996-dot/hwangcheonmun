@@ -170,6 +170,31 @@
    "made_on": "2027-01-02",
    "file_path": "files/characters/252feeee-83f9-455c-948c-cf6436871585.webp",
    "thumb_path": "files/characters/a3d85288-5af6-47f9-9844-bae17f221946.webp"
+  },
+  {
+   "id": "50a831ca-238d-411c-a518-970eaa42ce1a",
+   "created_at": "2027-01-02T02:35:39.874Z",
+   "kind": "characters",
+   "title": "은섬연운_銀蟾煙雲",
+   "draft": false,
+   "info": {
+    "role": "원귀를 큰무당에게 인도해 승천을 돕는 자_ 사신02",
+    "nature": "늘 잔잔한 미소를 띤 차분한 성격",
+    "look": "은섬연운_銀蟾煙雲_ 은 은, 두꺼비 섬, 연기 연, 구름 운 _ 한자 \"섬\"은 주로 두꺼비, 달, 달빛으로 묘사 / 은빛 달을 감싸는 안개비",
+    "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in every",
+    "group": "은섬연운",
+    "images": [
+     {
+      "path": "files/characters/f4425868-7953-4bf4-a37b-82fc77054ce4.webp",
+      "thumb": "files/characters/a83c7188-02dd-4221-8a47-a64b332a3f0c.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2027-01-02",
+   "file_path": "files/characters/f4425868-7953-4bf4-a37b-82fc77054ce4.webp",
+   "thumb_path": "files/characters/a83c7188-02dd-4221-8a47-a64b332a3f0c.webp"
   }
  ],
  "links": []
