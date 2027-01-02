@@ -195,6 +195,31 @@
    "made_on": "2027-01-02",
    "file_path": "files/characters/f4425868-7953-4bf4-a37b-82fc77054ce4.webp",
    "thumb_path": "files/characters/a83c7188-02dd-4221-8a47-a64b332a3f0c.webp"
+  },
+  {
+   "id": "23bac797-5377-4f3b-83c1-f1a365c72713",
+   "created_at": "2027-01-02T02:50:09.373Z",
+   "kind": "characters",
+   "title": "큰무당",
+   "draft": false,
+   "info": {
+    "role": "이승을 떠도는 혼을 삼도천까지 인도하는 역할",
+    "nature": "알 수 없음",
+    "look": "큰무당",
+    "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in every view, no high or low angle, no",
+    "group": "큰무당",
+    "images": [
+     {
+      "path": "files/characters/4748e580-4e12-4853-97bb-841836a8b739.webp",
+      "thumb": "files/characters/1764c5c9-d04e-4e25-a727-66623ccf137c.webp",
+      "label": ""
+     }
+    ],
+    "more": true
+   },
+   "made_on": "2027-01-02",
+   "file_path": "files/characters/4748e580-4e12-4853-97bb-841836a8b739.webp",
+   "thumb_path": "files/characters/1764c5c9-d04e-4e25-a727-66623ccf137c.webp"
   }
  ],
  "links": []
