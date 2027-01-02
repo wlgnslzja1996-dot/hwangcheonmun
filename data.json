@@ -107,7 +107,7 @@
     "nature": "거침없는 기백과 야성미를 지닌 호방한 장군",
     "look": "사백무강_死魄武剛_ 죽을 사, 넋 백, 굳셀 무, 굳셀 강_ 달빛이 죽은 어둠 속에서도, 꺾이지 않는 굳센 무인",
     "prompt": "Character reference sheet in a sharp, stylish seinen manga style. Landscape, 3:2.\n\nLAYOUT: One image, three views of the same character.\n- Left half: full-body front view at eye level, head to feet visible.\n- Upper right: face and shoulders, front view.\n- Lower right: face and shoulders, three-quarter view (head turned 45° to the viewer's left).\n- Identical face, hair, colors, accessories and outfit in all views. Face close-ups same size, stacked; full body as tall as both.\n- No text, labels or borders. Plain light gray background.\n\nSTYLE: Crisp, confident ink lines with varied weight. Sharp facial features, narrow almond-shaped eyes with small highlights. Hair in sharp, clumped strands. Screentone-style shading with clean, muted, low-saturation colors. Controlled shadows from an upper-left light. Eye-level camera in every view, no high or low angle, no foreshortening.\n\nPROPORTIONS:",
-    "group": "백무강",
+    "group": "사백무강",
     "images": [
      {
       "path": "files/characters/417fe8bf-1b6f-4cc3-8158-7cfc3b37e5d8.webp",
